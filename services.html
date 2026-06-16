@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services — Laser, CNC, Printing & Signage | Shri Tech Udupi</title>
+  <meta name="description" content="Full-service workshop offering high-precision acrylic, MDF, and metal laser cutting, CNC machining, digital printing, flex/vinyl banners, and 3D signboards.">
+  <link rel="stylesheet" href="style.css?v=1.0.7">
+</head>
+<body>
+  <script>
+    if (sessionStorage.getItem('shriTechVisited')) {
+      document.write('<style>#preloader { display: none !important; }</style>');
+    } else {
+      sessionStorage.setItem('shriTechVisited', 'true');
+    }
+  </script>
+
+  <!-- --- PRELOADER --- -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-content">
+      <div class="preloader-logo-wrap">
+        <img src="images/shreetech-logo.jpg" alt="Shri Tech Logo" class="preloader-logo">
+        <div class="preloader-spinner"></div>
+      </div>
+      <div class="preloader-text">Shri<span>Tech</span></div>
+    </div>
+  </div>
+
+  <!-- --- HEADER / NAVIGATION --- -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="navLogo" style="display: flex; align-items: center; gap: 0.8rem;">
+        <img src="images/shreetech-logo.jpg" alt="Shri Tech Logo" style="height: 40px; width: auto; max-width: 160px; object-fit: contain; border-radius: 4px;">
+        Shri<span>Tech</span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link" id="navHome">Home</a>
+        <a href="services.html" class="nav-link active" id="navServices">Services</a>
+        <a href="portfolio.html" class="nav-link" id="navPortfolio">Portfolio</a>
+        <a href="about.html" class="nav-link" id="navAbout">About</a>
+        <a href="contact.html" class="nav-link" id="navContact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:+919343163018" class="phone-link" id="navPhone">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          +91 93431 63018
+        </a>
+        <a href="contact.html" class="btn btn-primary" id="navQuoteBtn">Get Quote</a>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- --- PAGE HERO --- -->
+  <section class="page-hero">
+    <div class="container">
+      <h1 class="page-hero-title">Everything you need —made in one workshop.</h1>
+      <p class="page-hero-desc">From a single signboard to large-scale store branding, our laser, CNC and print teams handle the whole job in-house so you get speed, consistency and quality.</p>
+    </div>
+  </section>
+
+  <!-- --- DETAILED SERVICES LIST --- -->
+  <section class="services-list-section">
+    <div class="container">
+      
+      <!-- 01 Laser Cutting -->
+      <div class="service-detail-block" id="detLaser">
+        <div class="service-detail-content">
+          <span class="service-detail-num">01</span>
+          <h2 class="service-detail-title">Laser Cutting Services</h2>
+          <p class="service-detail-desc">
+            Our state-of-the-art laser cutting systems deliver micro-precise edge quality across flat materials. Perfect for complex shapes, intricate typography, custom templates, and prototype fabrications.
+          </p>
+          <ul class="service-features-list">
+            <li class="service-feature-item">✓ Acrylic cutting (up to 20mm)</li>
+            <li class="service-feature-item">✓ MDF & wooden panels</li>
+            <li class="service-feature-item">✓ Thin metal sheet profiling</li>
+            <li class="service-feature-item">✓ Custom shape fabrication</li>
+            <li class="service-feature-item">✓ Decorative screens & grills</li>
+            <li class="service-feature-item">✓ High-precision stenciling</li>
+          </ul>
+          <a href="contact.html?service=laser" class="btn btn-primary">Request a quote</a>
+        </div>
+        <div class="service-detail-visual" style="padding: 0; overflow: hidden; border-radius: 16px; border: 1px solid var(--border-color);">
+          <img src="images/work-acrylic-trophy.webp" alt="Laser Cutting" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+      </div>
+
+      <!-- 02 CNC Machining -->
+      <div class="service-detail-block" id="detCNC">
+        <div class="service-detail-content">
+          <span class="service-detail-num">02</span>
+          <h2 class="service-detail-title">CNC Machining & Routing</h2>
+          <p class="service-detail-desc">
+            For heavy-duty cutting, carving, and 3D engraving, our CNC machining center cuts large-format sheets with high accuracy. Ideal for building custom architectural panels, solid wood branding, and large composite signs.
+          </p>
+          <ul class="service-features-list">
+            <li class="service-feature-item">✓ Precision carving & wood routing</li>
+            <li class="service-feature-item">✓ ACP panel sheet sizing & slots</li>
+            <li class="service-feature-item">✓ 3D letters and relief carving</li>
+            <li class="service-feature-item">✓ Heavy composite sheet work</li>
+            <li class="service-feature-item">✓ Aluminum sheet engraving</li>
+            <li class="service-feature-item">✓ Furniture component prep</li>
+          </ul>
+          <a href="contact.html?service=cnc" class="btn btn-primary">Request a quote</a>
+        </div>
+        <div class="service-detail-visual" style="padding: 0; overflow: hidden; border-radius: 16px; border: 1px solid var(--border-color);">
+          <img src="images/work-adarsha-arch.webp" alt="CNC Machining" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+      </div>
+
+      <!-- 03 Digital Printing -->
+      <div class="service-detail-block" id="detPrint">
+        <div class="service-detail-content">
+          <span class="service-detail-num">03</span>
+          <h2 class="service-detail-title">Digital Printing & Media</h2>
+          <p class="service-detail-desc">
+            We provide vivid, large-format printing on multiple roll and sheet materials. Using outdoor-rated pigment inks, our prints survive sun and monsoon rain without fading, ensuring your business looks bright year-round.
+          </p>
+          <ul class="service-features-list">
+            <li class="service-feature-item">✓ High-res flex banners</li>
+            <li class="service-feature-item">✓ Gloss/matte vinyl stickers</li>
+            <li class="service-feature-item">✓ Custom wall wraps & glass decals</li>
+            <li class="service-feature-item">✓ Event standees & backdrop panels</li>
+            <li class="service-feature-item">✓ Vehicle branding wraps</li>
+            <li class="service-feature-item">✓ One-way vision glass vinyls</li>
+          </ul>
+          <a href="contact.html?service=printing" class="btn btn-primary">Request a quote</a>
+        </div>
+        <div class="service-detail-visual" style="padding: 0; overflow: hidden; border-radius: 16px; border: 1px solid var(--border-color);">
+          <img src="images/work-standees.webp" alt="Digital Printing" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+      </div>
+
+      <!-- 04 Sign Boards -->
+      <div class="service-detail-block" id="detSign">
+        <div class="service-detail-content">
+          <span class="service-detail-num">04</span>
+          <h2 class="service-detail-title">LED & Custom Sign Boards</h2>
+          <p class="service-detail-desc">
+            Our specialty. We craft premium storefront signs using weather-proof ACP backings, precise acrylic letter casings, and high-efficiency Samsung LED modules for bright, even, long-lasting storefront lighting.
+          </p>
+          <ul class="service-features-list">
+            <li class="service-feature-item">✓ Backlit LED acrylic signs</li>
+            <li class="service-feature-item">✓ Front-lit acrylic letters</li>
+            <li class="service-feature-item">✓ Brushed metal look letters</li>
+            <li class="service-feature-item">✓ Custom glowing neon signs</li>
+            <li class="service-feature-item">✓ ACP board framing & installs</li>
+            <li class="service-feature-item">✓ Dual-language signage designs</li>
+          </ul>
+          <a href="contact.html?service=signage" class="btn btn-primary">Request a quote</a>
+        </div>
+        <div class="service-detail-visual" style="padding: 0; overflow: hidden; border-radius: 16px; border: 1px solid var(--border-color);">
+          <img src="images/work-truecare.webp" alt="Sign Boards" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+      </div>
+
+      <!-- 05 Advertising Displays -->
+      <div class="service-detail-block" id="detAds">
+        <div class="service-detail-content">
+          <span class="service-detail-num">05</span>
+          <h2 class="service-detail-title">Advertising Displays & Branding</h2>
+          <p class="service-detail-desc">
+            Complete showroom, retail outlet, and corporate office branding solutions. We design and install interior graphics, direction boards, informational panels, and event booths that make a great first impression.
+          </p>
+          <ul class="service-features-list">
+            <li class="service-feature-item">✓ Full storefront glass branding</li>
+            <li class="service-feature-item">✓ Lobby & reception logo plates</li>
+            <li class="service-feature-item">✓ Custom promotional display racks</li>
+            <li class="service-feature-item">✓ Directional signage blocks</li>
+            <li class="service-feature-item">✓ Trade show backdrop stands</li>
+            <li class="service-feature-item">✓ Aluminum roll-up standees</li>
+          </ul>
+          <a href="contact.html?service=displays" class="btn btn-primary">Request a quote</a>
+        </div>
+        <div class="service-detail-visual" style="padding: 0; overflow: hidden; border-radius: 16px; border: 1px solid var(--border-color);">
+          <img src="images/work-signage-wall.webp" alt="Advertising Displays" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- --- CTA PANEL --- -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="cta-banner text-center">
+        <div class="cta-content">
+          <h2 class="cta-title">Ready to launch your project?</h2>
+          <p class="cta-desc">Reach out to Udupi's expert fabrication team today. Tell us your size, quantity and material requirements for a free quotation.</p>
+          <div class="cta-buttons">
+            <a href="tel:+919343163018" class="btn btn-primary">Call Workshop</a>
+            <a href="contact.html" class="btn btn-orange">Get Online Quote</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- FOOTER --- -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-info">
+        <a href="index.html" class="logo" id="footerLogo" style="display: flex; align-items: center; gap: 0.8rem;">
+          <img src="images/shreetech-logo.jpg" alt="Shri Tech Logo" style="height: 32px; width: auto; max-width: 140px; object-fit: contain; border-radius: 4px;">
+          Shri<span>Tech</span>
+        </a>
+        <p class="footer-info-desc">
+          Udupi's trusted workshop for laser cutting, CNC, digital printing and signage. Quality work, on time, every time.
+        </p>
+      </div>
+
+      <div class="footer-nav">
+        <h4 class="footer-title">Navigation</h4>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+
+      <div class="footer-contact">
+        <h4 class="footer-title">Workshop Address</h4>
+        
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon">📍</div>
+          <div class="footer-contact-text">Bus Stand, Kalsanka Ambagilu Road, Udupi – 576101</div>
+        </div>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon">📞</div>
+          <div class="footer-contact-text">
+            <a href="tel:+919343163018">+91 93431 63018</a>
+          </div>
+        </div>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon">✉️</div>
+          <div class="footer-contact-text">
+            <a href="mailto:aithal01@gmail.com">aithal01@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon">🕒</div>
+          <div class="footer-contact-text">Mon – Sat · 9:30 AM – 7:30 PM</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>&copy; 2026 Shri Tech. All rights reserved.</div>
+      <a href="https://wa.me/919343163018?text=Hi%20Shri%20Tech%2C%20I'd%20like%20a%20quote." target="_blank" class="footer-badge" id="footerWhatsappBadge">
+        <span style="color: #25D366; font-size: 1.1rem;">●</span> Chat on WhatsApp
+      </a>
+    </div>
+  </footer>
+
+  <script src="main.js?v=1.0.7"></script>
+</body>
+</html>

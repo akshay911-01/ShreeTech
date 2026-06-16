@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Recent Signage, Laser & Print Work | Shri Tech</title>
+  <meta name="description" content="Explore our portfolio of recent storefront signboards, 3D acrylic signs, backlit college logos, and laser-cut trophies delivered in Udupi and coastal Karnataka.">
+  <link rel="stylesheet" href="style.css?v=1.0.7">
+  <style>
+    .portfolio-img-wrapper {
+      position: relative;
+      aspect-ratio: 16/10;
+      background-color: #0d0f14;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border-color);
+    }
+    .portfolio-fallback-svg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #0b0d14;
+      z-index: 1;
+    }
+    .portfolio-img-wrapper img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 2;
+      display: block;
+      transition: opacity 0.2s ease;
+    }
+  </style>
+</head>
+<body>
+  <script>
+    if (sessionStorage.getItem('shriTechVisited')) {
+      document.write('<style>#preloader { display: none !important; }</style>');
+    } else {
+      sessionStorage.setItem('shriTechVisited', 'true');
+    }
+  </script>
+
+  <!-- --- PRELOADER --- -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-content">
+      <div class="preloader-logo-wrap">
+        <img src="images/shreetech-logo.jpg" alt="Shri Tech Logo" class="preloader-logo">
+        <div class="preloader-spinner"></div>
+      </div>
+      <div class="preloader-text">Shri<span>Tech</span></div>
+    </div>
+  </div>
+
+  <!-- --- HEADER / NAVIGATION --- -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="navLogo" style="display: flex; align-items: center; gap: 0.8rem;">
+        <img src="images/shreetech-logo.jpg" alt="Shri Tech Logo" style="height: 40px; width: auto; max-width: 160px; object-fit: contain; border-radius: 4px;">
+        Shri<span>Tech</span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link" id="navHome">Home</a>
+        <a href="services.html" class="nav-link" id="navServices">Services</a>
+        <a href="portfolio.html" class="nav-link active" id="navPortfolio">Portfolio</a>
+        <a href="about.html" class="nav-link" id="navAbout">About</a>
+        <a href="contact.html" class="nav-link" id="navContact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:+919343163018" class="phone-link" id="navPhone">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          +91 93431 63018
+        </a>
+        <a href="contact.html" class="btn btn-primary" id="navQuoteBtn">Get Quote</a>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- --- PAGE HERO --- -->
+  <section class="page-hero">
+    <div class="container">
+      <h1 class="page-hero-title">Work that speaks loudly.</h1>
+      <p class="page-hero-desc">A look at recent signboards, laser-cut decor, CNC builds and large-format printing delivered from our Udupi workshop.</p>
+    </div>
+  </section>
+
+  <!-- --- GALLERY SECTION --- -->
+  <section class="section">
+    <div class="container">
+      
+      <!-- Filter Buttons -->
+      <div class="portfolio-filters">
+        <button class="filter-btn active" data-filter="all">All Work</button>
+        <button class="filter-btn" data-filter="signage">Sign Boards</button>
+        <button class="filter-btn" data-filter="laser">Laser & CNC</button>
+        <button class="filter-btn" data-filter="printing">Printing & Standees</button>
+      </div>
+
+      <!-- Portfolio Grid -->
+      <div class="portfolio-grid">
+        
+        <!-- 01 Truecare Polyclinic -->
+        <div class="portfolio-card" data-category="signage" id="cardTruecare">
+          <div class="portfolio-img-wrapper">
+            <div class="portfolio-fallback-svg">
+              <svg viewBox="0 0 200 120" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: 100%;">
+                <rect width="200" height="120" fill="#0d111a" />
+                <rect x="20" y="35" width="160" height="50" rx="4" fill="#171e2e" stroke="rgba(255,255,255,0.05)" />
+                <path d="M40 50h10v20H40zM35 55h20v10H35z" fill="#00f2fe" style="filter: drop-shadow(0 0 4px #00f2fe);" />
+                <text x="65" y="65" font-family="'Outfit', sans-serif" font-weight="700" font-size="12" fill="#f8fafc">TRUECARE POLYCLINIC</text>
+                <text x="65" y="77" font-family="'Outfit', sans-serif" font-size="8" fill="#94a3b8">3D Backlit Acrylic Sign</text>
+              </svg>
+            </div>
+            <img src="images/work-truecare.webp" alt="Truecare Polyclinic 3D Sign Board" onerror="this.style.opacity='0';">
+            <span class="portfolio-tag">Sign Boards</span>
+          </div>
+          <div class="portfolio-content">
+            <h3 class="portfolio-title">Truecare Polyclinic 3D Sign Board</h3>
+            <p class="portfolio-desc">Bilingual 3D acrylic lettering with backlit ACP base for Truecare Polyclinic, Kapu.</p>
+          </div>
+        </div>
+
+        <!-- 02 Netra Jyothi College -->
+        <div class="portfolio-card" data-category="signage" id="cardNetra">
+          <div class="portfolio-img-wrapper">
+            <div class="portfolio-fallback-svg">
+              <svg viewBox="0 0 200 120" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: 100%;">
+                <rect width="200" height="120" fill="#0d111a" />
+                <path d="M70 60s20-20 30-20 30 20 30 20-20 20-30 20-30-20-30-20Z" stroke="#00f2fe" stroke-width="2" style="filter: drop-shadow(0 0 5px #00f2fe);" />
+                <circle cx="100" cy="60" r="10" stroke="#00f2fe" stroke-width="1.5" />
+                <text x="60" y="100" font-family="'Outfit', sans-serif" font-weight="700" font-size="9" fill="#f8fafc">NETRA JYOTHI COLLEGE</text>
+              </svg>
+            </div>
+            <img src="images/work-netra-college.webp" alt="Netra Jyothi College Backlit Logo" onerror="this.style.opacity='0';">
+            <span class="portfolio-tag">Sign Boards</span>
+          </div>
+          <div class="portfolio-content">
+            <h3 class="portfolio-title">Netra Jyothi College — Backlit Logo</h3>
+            <p class="portfolio-desc">Eye-shaped backlit acrylic logo wall for Netra Jyothi College, Udupi.</p>
+          </div>
+        </div>
+
+        <!-- 03 Adarsha Group of Institutions -->
+        <div class="portfolio-card" data-category="signage" id="cardAdarsha">
+          <div class="portfolio-img-wrapper">
+            <div class="portfolio-fallback-svg">
+              <svg viewBox="0 0 200 120" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: 100%;">
+                <rect width="200" height="120" fill="#0f1015" />
+                <path d="M40 100V40h120v60" stroke="#ff7b00" stroke-width="3" />
+                <rect x="35" y="90" width="10" height="10" fill="#2d3345" />
+                <rect x="155" y="90" width="10" height="10" fill="#2d3345" />
+                <text x="65" y="32" font-family="'Outfit', sans-serif" font-weight="700" font-size="9" fill="#f8fafc">ADARSHA GROUP</text>
+              </svg>
+            </div>
+            <img src="images/work-adarsha-arch.webp" alt="Adarsha Group Entrance Arch" onerror="this.style.opacity='0';">
+            <span class="portfolio-tag">Sign Boards</span>
+          </div>
+          <div class="portfolio-content">
+            <h3 class="portfolio-title">Adarsha Group of Institutions — Entrance Arch</h3>
+            <p class="portfolio-desc">Large-scale entrance arch with 3D channel lettering for Adarsha Group.</p>
+          </div>
+        </div>
+
+        <!-- 04 ARM Kia Trophies -->
+        <div class="portfolio-card" data-category="laser" id="cardKia">
+          <div class="portfolio-img-wrapper">
+            <div class="portfolio-fallback-svg">
+              <svg viewBox="0 0 200 120" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: 100%;">
+                <rect width="200" height="120" fill="#0d111a" />
+                <path d="M85 90V80h30v10H85Z" fill="#2d3345" />
+                <path d="M92 80V60h16v20H92Z" fill="#1f2430" />
+                <path d="M80 30h40l-8 30H88L80 30Z" fill="url(#trophyGrad)" stroke="rgba(255,255,255,0.1)" />
+                <defs>
+                  <linearGradient id="trophyGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop stop-color="#00f2fe" />
+                    <stop offset="1" stop-color="transparent" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <img src="images/work-acrylic-trophy.webp" alt="ARM Kia Trophies" onerror="this.style.opacity='0';">
+            <span class="portfolio-tag">Laser & CNC</span>
+          </div>
+          <div class="portfolio-content">
+            <h3 class="portfolio-title">ARM Kia Acrylic Award Trophies</h3>
+            <p class="portfolio-desc">Precision laser-cut acrylic trophies for ARM Kia Business Seminar 2025.</p>
+          </div>
+        </div>
+
+        <!-- 05 OG Energy Standees -->
+        <div class="portfolio-card" data-category="printing" id="cardOG">
+          <div class="portfolio-img-wrapper">
+            <div class="portfolio-fallback-svg">
+              <svg viewBox="0 0 200 120" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: 100%;">
+                <rect width="200" height="120" fill="#0d111a" />
+                <rect x="85" y="25" width="30" height="80" rx="2" fill="url(#standeeCardGrad)" stroke="rgba(255,255,255,0.05)" />
+                <line x1="80" y1="105" x2="120" y2="105" stroke="#ff7b00" stroke-width="2" />
+                <defs>
+                  <linearGradient id="standeeCardGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop stop-color="#ff7b00" />
+                    <stop offset="1" stop-color="#7b2cbf" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <img src="images/work-standees.webp" alt="OG Energy Personalised Standees" onerror="this.style.opacity='0';">
+            <span class="portfolio-tag">Printing & Standees</span>
+          </div>
+          <div class="portfolio-content">
+            <h3 class="portfolio-title">OG Energy Personalised Standees</h3>
+            <p class="portfolio-desc">Photo-cut custom standees printed and mounted on acrylic bases for team event.</p>
+          </div>
+        </div>
+
+        <!-- 06 Brand Signage Wall -->
+        <div class="portfolio-card" data-category="printing" id="cardShowroom">
+          <div class="portfolio-img-wrapper">
+            <div class="portfolio-fallback-svg">
+              <svg viewBox="0 0 200 120" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: 100%;">
+                <rect width="200" height="120" fill="#0d111a" />
+                <rect x="25" y="30" width="45" height="60" rx="3" fill="#1f2430" />
+                <rect x="77" y="30" width="45" height="60" rx="3" fill="#1f2430" />
+                <rect x="130" y="30" width="45" height="60" rx="3" fill="#1f2430" />
+                <circle cx="47" cy="60" r="10" fill="#00f2fe" opacity="0.3" />
+                <circle cx="100" cy="60" r="10" fill="#ff7b00" opacity="0.3" />
+              </svg>
+            </div>
+            <img src="images/work-signage-wall.webp" alt="Brand Signage Showroom Wall" onerror="this.style.opacity='0';">
+            <span class="portfolio-tag">Printing & Standees</span>
+          </div>
+          <div class="portfolio-content">
+            <h3 class="portfolio-title">Brand Signage Showroom Wall</h3>
+            <p class="portfolio-desc">End-to-end showroom signage display featuring multiple brand executions.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- --- FOOTER --- -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-info">
+        <a href="index.html" class="logo" id="footerLogo" style="display: flex; align-items: center; gap: 0.8rem;">
+          <img src="images/shreetech-logo.jpg" alt="Shri Tech Logo" style="height: 32px; width: auto; max-width: 140px; object-fit: contain; border-radius: 4px;">
+          Shri<span>Tech</span>
+        </a>
+        <p class="footer-info-desc">
+          Udupi's trusted workshop for laser cutting, CNC, digital printing and signage. Quality work, on time, every time.
+        </p>
+      </div>
+
+      <div class="footer-nav">
+        <h4 class="footer-title">Navigation</h4>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+
+      <div class="footer-contact">
+        <h4 class="footer-title">Workshop Address</h4>
+        
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon">📍</div>
+          <div class="footer-contact-text">Bus Stand, Kalsanka Ambagilu Road, Udupi – 576101</div>
+        </div>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon">📞</div>
+          <div class="footer-contact-text">
+            <a href="tel:+919343163018">+91 93431 63018</a>
+          </div>
+        </div>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon">✉️</div>
+          <div class="footer-contact-text">
+            <a href="mailto:aithal01@gmail.com">aithal01@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon">🕒</div>
+          <div class="footer-contact-text">Mon – Sat · 9:30 AM – 7:30 PM</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>&copy; 2026 Shri Tech. All rights reserved.</div>
+      <a href="https://wa.me/919343163018?text=Hi%20Shri%20Tech%2C%20I'd%20like%20a%20quote." target="_blank" class="footer-badge" id="footerWhatsappBadge">
+        <span style="color: #25D366; font-size: 1.1rem;">●</span> Chat on WhatsApp
+      </a>
+    </div>
+  </footer>
+
+  <script src="main.js?v=1.0.7"></script>
+</body>
+</html>
